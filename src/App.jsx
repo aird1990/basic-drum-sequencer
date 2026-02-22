@@ -1495,7 +1495,7 @@ const mapPresetToGrid = (preset) => {
 
 export default function App() {
   // --- 状態管理 ---
-  const [grid, setGrid] = useState(mapPresetToGrid(PRESETS['Basic 1 (8 Beat)']));
+  const [grid, setGrid] = useState(mapPresetToGrid(PRESETS['8 Beat 1']));
   const [isPlaying, setIsPlaying] = useState(false);
   const [bpm, setBpm] = useState(120);
   const [currentStep, setCurrentStep] = useState(0);
@@ -1504,7 +1504,7 @@ export default function App() {
   const [trackMutes, setTrackMutes] = useState(Array(8).fill(false));
   const [midiMap, setMidiMap] = useState(INSTRUMENTS.map(i => i.defaultMidi));
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
-  const [selectedPreset, setSelectedPreset] = useState('Basic 1 (8 Beat)');
+  const [selectedPreset, setSelectedPreset] = useState('8 Beat 1');
   const [tempMidiMap, setTempMidiMap] = useState([]);
   const [isAutoScroll, setIsAutoScroll] = useState(true);
   const [isExporting, setIsExporting] = useState(false);
